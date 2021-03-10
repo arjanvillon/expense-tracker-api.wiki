@@ -38,6 +38,8 @@ Feature branches should be named in the following format: `{type}-{feature-id}-{
   * patch/168-transitions
   * release/1.0.0
 
+> For more info about types of bugs, click [here](Patch vs Hotfix vs Coldfix vs Bugfix: Differences Explained)
+
 ## Good commit message
 Credits to [Tim pope](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 
