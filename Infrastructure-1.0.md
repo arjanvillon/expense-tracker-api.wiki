@@ -5,7 +5,7 @@
 3. Deploy to `production` by merging to `develop`
 
 ## Workflow
-`
+```
 cd {api repository}
 docker-compose up --build
 # api app is now running on localhost:8000
@@ -14,5 +14,7 @@ docker-compose exec backend python manage.py makemigrations
 docker-compose exec backend python manage.py collectstatic
 # to create superuser
 docker-compose exec backend python manage.py createsuperuser
-`
+```
+
+
 
